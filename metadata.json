@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Fly High Airline Reservation System",
+  "description": "A world-class airline reservation system built with React, TypeScript, and Tailwind CSS, powered by the Gemini API for dynamic flight data and analytics. This application showcases a modern, responsive UI for both customer and administrative functions, including user registration and dynamic flight status updates.",
+  "requestFramePermissions": []
+}
